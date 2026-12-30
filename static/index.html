@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#183a29"><title>RiceGuard AI — Rice plant health</title><link rel="stylesheet" href="/assets/style.css"></head>
+<body>
+  <aside class="sidebar" id="sidebar">
+    <a href="#dashboard" class="brand"><span class="mark" aria-hidden="true">✳</span><span>RiceGuard <em>AI</em><small>Crop health workspace</small></span></a>
+    <nav id="nav"><button data-page="dashboard" class="active"><span>⌂</span> Overview</button><button data-page="scan"><span>◎</span> Disease detection</button><button data-page="history"><span>◷</span> Scan history</button><button data-page="analytics"><span>▥</span> Analytics</button><button data-page="dataset"><span>▧</span> Dataset</button><button data-page="guide"><span>◇</span> Disease guide</button></nav>
+    <div class="side-bottom"><div class="model"><i></i><div>Roboflow model<small id="modelstatus">Checking configuration</small></div></div><button class="account" id="account"><span class="avatar" id="avatar">G</span><span><b id="accountname">Guest workspace</b><small id="accountsub">Sign in to save scans</small></span><span>›</span></button></div>
+  </aside>
+  <main>
+    <header class="topbar"><div class="top-left"><button id="menu" aria-label="Toggle navigation">☰</button><span id="breadcrumb">Overview</span></div><button class="primary small" id="headeraction">New scan <span>↗</span></button></header>
+    <div id="content" class="content" aria-live="polite"></div>
+    <footer>RiceGuard AI <span>·</span> Computer science portfolio project <span>·</span> Tharun P</footer>
+  </main>
+  <dialog id="authdialog"><form id="authform"><button class="close" type="button" id="closeauth" aria-label="Close">×</button><div class="mark">✳</div><h2 id="authtitle">Welcome back</h2><p id="authintro">Sign in to your private crop health workspace.</p><label id="namelabel" hidden>Full name<input name="name" autocomplete="name" placeholder="Your name"></label><label>Email address<input type="email" name="email" required autocomplete="email" placeholder="you@example.com"></label><label>Password<input type="password" name="password" autocomplete="current-password" required minlength="8" placeholder="At least 8 characters"></label><p id="autherror" class="error" role="alert"></p><button class="primary" id="authsubmit">Sign in</button><p class="authswitch" id="authswitch"></p></form></dialog>
+  <div id="toast" role="status"></div>
+  <script src="/assets/app.js" defer></script>
+</body></html>
