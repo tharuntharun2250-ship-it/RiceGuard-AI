@@ -2,6 +2,13 @@
 
 RiceGuard AI is a computer vision application that uses an existing trained Roboflow model to analyze rice leaf images. It combines image-based predictions with a responsive crop health workspace, scan history, analytics and general disease management guidance.
 
+## 🌐 Live Demo
+
+- **Live Application:** [Launch RiceGuard AI](https://riceguard-ai-6p7d.onrender.com/)
+- **GitHub Repository:** [View Source Code](https://github.com/tharuntharun2250-ship-it/RiceGuard-AI)
+
+The free hosted service may take a moment to wake up.
+
 ## ✨ Features
 
 - Secure account registration, login and logout with hashed passwords and HTTP-only session cookies
